@@ -1,9 +1,9 @@
-## Issues
+## [Issues](https://github.com/paoloumali/paoloumali.github.io/issues)
 
 * Brief title, 2 words is nice
 * Apply a label
 
-## PRs
+## [PRs](https://github.com/paoloumali/paoloumali.github.io/pulls)
 
 * Should refer to an issue in the description, e.g. Fixes \#1
 * Create a branch first
