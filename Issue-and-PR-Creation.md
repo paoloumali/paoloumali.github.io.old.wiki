@@ -15,6 +15,6 @@
 
 ## Projects Update
 
-- Go to Projects tab
+- Go to [Projects](https://github.com/paoloumali/paoloumali.github.io/projects) tab
 - Assign _Issues_ to appropriate person
 - Only one item should be _In Progress_ for a person
