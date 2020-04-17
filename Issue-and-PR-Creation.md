@@ -3,7 +3,7 @@
 * Brief title, 2 words is nice
 * Apply a label
 
-# PRs
+## PRs
 
 * Should refer to an issue in the description, e.g. Fixes \#1
 * Create a branch first
@@ -12,3 +12,9 @@
     * i19b-someBug
     * i19f-someFeatureOrEnhancement
   * then in the UI, start a new PR off that branch
+
+## Projects Update
+
+- Go to Projects tab
+- Assign _Issues_ to appropriate person
+- Only one item should be _In Progress_ for a person
